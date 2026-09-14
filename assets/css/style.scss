@@ -109,13 +109,6 @@ body {
     text-align: left;
 }
 
-.test-reference table th:nth-child(n+3),
-.test-reference table td:nth-child(n+3) {
-  min-width: 4em;
-  text-align: center;
-  white-space: nowrap;
-}
-
 
 .main-content blockquote.callout-tip {
   border-color: $tip-border-color;

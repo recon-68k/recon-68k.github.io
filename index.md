@@ -15,7 +15,9 @@ over serial to run diagnostic tests using the Test Manager that's built into the
 
 # What You Need
 - [Reconnaissance App](https://github.com/recon-68k/reconnaissance-app/releases)
-  - Available for macOS 14 Sonoma or later, Windows 10, and Windows 11
+  - macOS Sonoma (14.0) or later
+  - Windows 10 and 11
+  - Linux: tested on Mint 22.3 and Ubuntu 26.04 LTS
 - [A supported Classic Macintosh computer](#supported-models)
 - [USB-Serial adapter](#serial-adapters-and-cables) or a PC with an on-board serial port
 - [Serial cable](#serial-adapters-and-cables)
@@ -39,14 +41,25 @@ over serial to run diagnostic tests using the Test Manager that's built into the
 - Macintosh IIcx
 - Macintosh SE/30
 - Macintosh IIsi
-- Macintosh LC III
+- Macintosh IIci
+- Quadra 605
+- Quadra/Centris 610
+- Quadra/Centris 650
+- Quadra 700
+- Quadra 800
+- Quadra 840av (experimental)
+- LC III
+- LC 475
+- LC 575, "Mystic"
+- Performa 475, 476
+- Performa 575, 576, 577
 
 **Coming Soon – Under Active Development**
-- Macintosh IIci
-- Macintosh LC II
-- Macintosh Color Classic
+- Macintosh Portable
 - Macintosh IIx
 - Macintosh IIfx
+- LC II
+- Color Classic
 
 # Starting a Mac in Diagnostic Mode
 **Sad chime or no chime during power on/reset**
@@ -70,6 +83,9 @@ I'm not sure what the result of a test means.
 I know my logic board has a fault but all of the tests are passing!
 : Oh no! Discuss it over on [TinkerDifferent](https://tinkerdifferent.com/forums/macintosh.28/).
 
+Are machines with custom ROMs supported?
+: Generally, no; please install your factory original ROM to use Reconnaissance. Reconnaissance relies on the original ROM's diagnostic command set and model-specific quirks. Custom ROM support is planned for a future release.
+
 How can I see what **Reconnaissance** is doing behind the scenes?
 : The **File** menu has commands to reveal log files so you can see the commands and responses between the app and target Mac.
 
@@ -82,11 +98,8 @@ Can I develop custom diagnostics?
 Can I interact with the test manager using a terminal program?
 : Yes, you can run some basic tests this way. See the [Additional References](#additional-references) section for more information. Running tests manually can be challenging because some tests expect that test commands are run in a specific sequence.
 
-Will there be a Linux version?
-: Yes, a Linux version is under development.
-
 Is the project open source?
-: Absolutely! Full source code will be available soon.
+: Absolutely! Full source code is coming.
 
 # Serial Adapters and Cables
 You will need an appropriate serial cable to connect your Mac's Mini-DIN-8 modem port to your USB-Serial adapter, which almost certainly has a DE-9 male port (often referred to as a DB-9 port).

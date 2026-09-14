@@ -1,4 +1,4 @@
-Reconnaissance running on macOS 26 Tahoe
+Reconnaissance 1.0 running on macOS 26 Tahoe
 <div class="gallery">
   <a href="assets/images/screenshots/mac_01_home@2x.png" class="glightbox" data-gallery="screenshots">
     <img src="assets/images/screenshots/mac_01_home@2x.png" srcset="assets/images/screenshots/mac_01_home@2x.png 2x" alt="Home – Mac (dark mode)">
@@ -26,7 +26,7 @@ Reconnaissance running on macOS 26 Tahoe
   </a>
 </div>
 
-Reconnaissance running on Windows 11
+Reconnaissance 1.0 running on Windows 11
 <div class="gallery">
   <a href="assets/images/screenshots/win_01_home@2x.png" class="glightbox" data-gallery="screenshots-win">
     <img src="assets/images/screenshots/win_01_home@2x.png" srcset="assets/images/screenshots/win_01_home@2x.png 2x" alt="Home – Windows (dark mode)">
