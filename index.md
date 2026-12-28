@@ -38,10 +38,11 @@ over serial to run diagnostic tests using the Test Manager that's built into the
 # Supported Models
 **Currently Supported**
 - Macintosh II
+- Macintosh IIx
 - Macintosh IIcx
-- Macintosh SE/30
 - Macintosh IIsi
 - Macintosh IIci
+- Macintosh SE/30
 - Quadra 605
 - Quadra/Centris 610
 - Quadra/Centris 650
@@ -56,7 +57,6 @@ over serial to run diagnostic tests using the Test Manager that's built into the
 
 **Coming Soon – Under Active Development**
 - Macintosh Portable
-- Macintosh IIx
 - Macintosh IIfx
 - LC II
 - Color Classic
