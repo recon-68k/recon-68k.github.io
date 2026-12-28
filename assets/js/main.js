@@ -1,14 +1,16 @@
 function fixRetinaImage(img) {
-  function setHalfSize() {
+  // Images are assumed to be 2x unless the filename says @1x
+  const scale = /@1x\.\w+$/.test(img.src) ? 1 : 2;
+  function setDisplaySize() {
     if (img.naturalWidth) {
-      img.style.maxWidth = (img.naturalWidth / 2) + 'px';
-      img.style.maxHeight = (img.naturalHeight / 2) + 'px';
+      img.style.maxWidth = (img.naturalWidth / scale) + 'px';
+      img.style.maxHeight = (img.naturalHeight / scale) + 'px';
     }
   }
   if (img.complete && img.naturalWidth) {
-    setHalfSize();
+    setDisplaySize();
   } else {
-    img.addEventListener('load', setHalfSize);
+    img.addEventListener('load', setDisplaySize);
   }
 }
 
