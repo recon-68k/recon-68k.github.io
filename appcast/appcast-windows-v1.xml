@@ -5,6 +5,20 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
+      <title>Reconnaissance 1.1.8</title>
+      <pubDate>Mon, 28 Dec 2026 20:52:35 -06:00</pubDate>
+      <sparkle:version>1.1.8</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.8/Reconnaissance-1.1.8-win-x64.msi" sparkle:version="1.1.8" sparkle:shortVersionString="1.1.8" length="54677150" sparkle:os="windows-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="pw7a527lAjthHtL6R4TfJMlbwZJ8ERxbgWXnh01nDGQpgaZxKcChrkhiivpH/sjuq/mbnm6g1SI5PU0x/D+dBg==" />
+    </item>
+    <item>
+      <title>Reconnaissance 1.1.8</title>
+      <pubDate>Mon, 28 Dec 2026 20:53:19 -06:00</pubDate>
+      <sparkle:version>1.1.8</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.8/Reconnaissance-1.1.8-win-arm64.msi" sparkle:version="1.1.8" sparkle:shortVersionString="1.1.8" length="49376807" sparkle:os="windows-arm64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="1NS8d7t41t2ZQ7QSiMqVtG/pm24SWuoKMtFwCr3s+85msB+EkdpHSzAmNVF/cuDsduRvSwIwQOp/nNwr5dVADQ==" />
+    </item>
+    <item>
       <title>Reconnaissance 1.1.0</title>
       <pubDate>Sat, 19 Dec 2026 17:25:12 -06:00</pubDate>
       <sparkle:version>1.1.0</sparkle:version>

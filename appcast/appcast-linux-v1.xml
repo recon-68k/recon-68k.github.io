@@ -5,11 +5,18 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
-      <title>Reconnaissance 1.1.0</title>
-      <pubDate>Sat, 19 Dec 2026 17:23:34 -06:00</pubDate>
-      <sparkle:version>1.1.0</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.0/Reconnaissance-1.1.0-linux-x86_64.AppImage" sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" length="40315384" sparkle:os="linux-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="PpussSNAZPrUFjMTJMGgWrAqp9il1gy1XnKglGyYLPwTReRqNHxTuzzTJse5Hil2siI8li8Iw+UVquVyJYLAAQ==" />
+      <title>Reconnaissance 1.1.8</title>
+      <pubDate>Mon, 28 Dec 2026 20:38:00 -06:00</pubDate>
+      <sparkle:version>1.1.8</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.8/Reconnaissance-1.1.8-linux-x86_64.AppImage" sparkle:version="1.1.8" sparkle:shortVersionString="1.1.8" length="40315384" sparkle:os="linux-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="90DLxutX2BEqhUKdrOA4GDkmEJ5SFH7Dztx9hpkKAZLAGnNuvPr+2ctjGTFPySIkHyFuZNEsxwcpWeojEklJBw==" />
+    </item>
+    <item>
+      <title>Reconnaissance 1.1.8</title>
+      <pubDate>Mon, 28 Dec 2026 20:38:01 -06:00</pubDate>
+      <sparkle:version>1.1.8</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.8/Reconnaissance-1.1.8-linux-aarch64.AppImage" sparkle:version="1.1.8" sparkle:shortVersionString="1.1.8" length="38218248" sparkle:os="linux-arm64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="Li9HL6boxxpSRudPvfXb7o1Zi9FSN6nrDKsDVfbPoPEuQUHK0/YA4m8NWh3Bm1WQRs4ycoW4H2jK8P8yqwTSBw==" />
     </item>
     <item>
       <title>Reconnaissance 1.1.0</title>
@@ -17,6 +24,13 @@
       <sparkle:version>1.1.0</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.0/Reconnaissance-1.1.0-linux-aarch64.AppImage" sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" length="38218248" sparkle:os="linux-arm64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="y0va4sdONCfThNKPzWXF/ynT/r9BwzJIhxTKqDlmiHJXVqZek/RsjPRWtOJv2K9c3glFRmWZaZWf9pJ72gqLAw==" />
+    </item>
+    <item>
+      <title>Reconnaissance 1.1.0</title>
+      <pubDate>Sat, 19 Dec 2026 17:23:34 -06:00</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/recon-68k/reconnaissance-app/releases/download/v1.1.0/Reconnaissance-1.1.0-linux-x86_64.AppImage" sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" length="40315384" sparkle:os="linux-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="PpussSNAZPrUFjMTJMGgWrAqp9il1gy1XnKglGyYLPwTReRqNHxTuzzTJse5Hil2siI8li8Iw+UVquVyJYLAAQ==" />
     </item>
   </channel>
 </rss>
